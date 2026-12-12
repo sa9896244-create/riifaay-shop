@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="lo">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>Phoutthasone Ze | ຮ້ານຈຳໜ່າຍໂປຣເກມ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">PZ</span><span>Phoutthasone <b>Ze</b><small>GAME STORE</small></span></a>
+  <nav><a href="#products">ສິນຄ້າ</a><a href="#how">ວິທີສັ່ງຊື້</a><a href="admin.html">ຫຼັງບ້ານ</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">WELCOME TO OUR STORE</p>
+      <h1>Phoutthasone <span>Ze</span></h1>
+      <p>ຮ້ານຈຳໜ່າຍສິນຄ້າເກມດິຈິຕອນ</p>
+      <a class="btn primary" href="#products">ເບິ່ງສິນຄ້າ</a>
+    </div>
+    <div class="hero-badge"><span>ຮ້ານ</span><strong>PZ</strong><small>GAME STORE</small></div>
+  </section>
+
+  <section class="section" id="products">
+    <div class="section-head"><div><p class="eyebrow">OUR PRODUCTS</p><h2>ສິນຄ້າຂອງຮ້ານ</h2></div><span class="tag">ລາຄາເປັນກີບ</span></div>
+    <div id="product-list" class="product-grid"></div>
+  </section>
+
+  <section class="section how" id="how">
+    <p class="eyebrow">HOW TO ORDER</p><h2>ວິທີສັ່ງຊື້</h2>
+    <div class="steps">
+      <div><b>01</b><h3>ເລືອກສິນຄ້າ</h3><p>ເລືອກສິນຄ້າ ແລະໄລຍະເວລາ.</p></div>
+      <div><b>02</b><h3>ສົ່ງຄຳສັ່ງ</h3><p>ກອກຊື່ ແລະຊ່ອງທາງຕິດຕໍ່.</p></div>
+      <div><b>03</b><h3>ລໍຖ້າຢືນຢັນ</h3><p>ຕິດຕໍ່ຮ້ານເພື່ອຢືນຢັນລາຍການ.</p></div>
+    </div>
+  </section>
+  <section class="notice"><b>ໝາຍເຫດ:</b> ເວັບສະບັບນີ້ແມ່ນຕົວຢ່າງທົດລອງ. ການສັ່ງຊື້ຈະບັນທຶກຢູ່ໃນ browser ເຄື່ອງນີ້ເທົ່ານັ້ນ; ຍັງບໍ່ໄດ້ເຊື່ອມລະບົບຊຳລະເງິນ ຫຼືຖານຂໍ້ມູນອອນລາຍ.</section>
+</main>
+<footer><span>© 2026 Phoutthasone Ze</span><span>GAME STORE</span></footer>
+
+<div class="modal-backdrop" id="order-modal" hidden>
+  <div class="modal">
+    <button class="close" id="close-modal" aria-label="Close">×</button>
+    <p class="eyebrow">PLACE YOUR ORDER</p><h2>ສັ່ງຊື້ສິນຄ້າ</h2>
+    <form id="order-form">
+      <input type="hidden" id="product-id">
+      <label>ສິນຄ້າ <input id="product-name" readonly></label>
+      <label>ໄລຍະເວລາ <select id="duration" required></select></label>
+      <label>ຊື່ຜູ້ສັ່ງ <input id="customer-name" maxlength="60" required placeholder="ປ້ອນຊື່"></label>
+      <label>ຊ່ອງທາງຕິດຕໍ່ <input id="customer-contact" maxlength="80" required placeholder="ເບີໂທ ຫຼື Facebook"></label>
+      <div class="total">ລວມທັງໝົດ <strong id="total">0 ກີບ</strong></div>
+      <button class="btn primary full" type="submit">ຢືນຢັນຄຳສັ່ງ</button>
+    </form>
+    <p class="small-note">ຢ່າປ້ອນລະຫັດຜ່ານ, OTP ຫຼືຂໍ້ມູນບັນຊີທະນາຄານ.</p>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
